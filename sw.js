@@ -1,7 +1,7 @@
 // 一瞬手機版：離線快取。先用快取，背景更新；沒網路時仍可開啟。
 const CACHE = "isshun-mobile-v1";
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./mobile.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./assets/mobile-BIgIiOBi.js","./assets/mobile-CkpERqnM.css"])).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./mobile.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./assets/mobile-jVPfP7ct.js","./assets/mobile-81zW3Pvc.css"])).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
